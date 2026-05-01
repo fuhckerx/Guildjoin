@@ -1,0 +1,7 @@
+flask
+requests
+pyjwt
+pycryptodome
+protobuf
+gunicorn
+urllib3
